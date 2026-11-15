@@ -13,6 +13,11 @@
 #   - bibtex:        BibTeX citation content, multiline (optional)
 #   - award:         Award text, shown in red (optional)
 # =============================================================================
+- title: 'A Decade of AIOps in Azure: Lessons from Production and the Path Ahead in the AI Era'
+  topic: Cloud Reliability
+  authors: Yingnong Dang, Si Qin, Qingwei Lin, Dongmei Zhang, Ryan Huang, Ze Li, Ken Hsieh, Cong Chen, Youjiang Wu, Xiaohan Yan, Minghua Ma, Jian Zhang, Murali Chintalapati, Zhangwei Xu
+  category: conference
+  venue: ICSE'27 (Technical Briefing)
 - title: 'Panacea: From Ambiguous Incidents to Safe Mitigation Policies at Azure Scale'
   topic: Incident Management
   authors: Ze Li, Chang Lou, Vivek Ramamurthy, Vignatha Yenugutala, Eion Blanchard, Minghua Ma, Hemant Malik, Shweta Patil, Murali Chintalapati
